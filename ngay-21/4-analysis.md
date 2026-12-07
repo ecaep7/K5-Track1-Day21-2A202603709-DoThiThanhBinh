@@ -82,7 +82,7 @@ Mỗi nhóm tách rõ phần quan sát (có trong `v1.csv`) và phần giả thu
 
 ## Kiểm grader và Judge
 
-**Kiểm tay 5 dòng công thức.** Bạn đối chiếu 5 ca với dataset:
+**Kiểm tay 5 dòng công thức.** Tôi đối chiếu 5 ca với dataset:
 
 | Ca | Ground truth | v1 | Kết luận |
 | --- | --- | --- | --- |
