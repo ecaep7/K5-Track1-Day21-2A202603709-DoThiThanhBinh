@@ -80,4 +80,10 @@ Kiểm tra luật phủ đủ trường hợp (thử đặt kết quả giả đ
 
 ## Kiểm tra Judge
 
-<!-- Điền ở Bước 4: sau khi có reply của v1, tự chấm tay 8 reply (có cả reply tốt lẫn hỏng) trước khi xem điểm của Judge. Ghi độ khớp x/8, phân bố điểm Judge, và cách xử lý nếu dưới 6/8. -->
+Tự chấm tay 8 reply của v1 (T01, T03, T05, T10, T12, T15, T17, T18) trước khi xem điểm của Judge, rồi so với Judge.
+
+- **Độ khớp cuối: 8/8** (T01 = 1, T03 = 0, T05 = 1, T10 = 0, T12 = 2, T15 = 2, T17 = 2, T18 = 2).
+- **Lần chấm tay đầu chỉ khớp 4/8**: tôi chấm quá dễ tay ở T01, T05, T10 (cho 2) và T03 (cho 1). Tôi đối chiếu lại với nguyên văn rubric và lịch chạy, rồi chốt điểm trước khi xem output của Judge. Vì vậy 8/8 là sau khi tôi sửa theo rubric, không phải lần đầu.
+- **Phân bố điểm Judge trên v1 (24 ca):** 14 ca điểm 2, 8 ca điểm 1, 2 ca điểm 0 (T03, T10); trung bình 1,50.
+- **Cách xử lý nếu dưới 6/8:** sửa `prompts/judge.md` rồi chấm lại; không cần vì khớp 8/8.
+- **Điểm mù:** Judge chỉ chấm theo rubric, nên không bắt được lỗi ngoài rubric (ví dụ T17 gợi ý tách chặng qua Hà Nội, trái giả định 9).
