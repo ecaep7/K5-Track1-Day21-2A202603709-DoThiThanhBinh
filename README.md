@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Đỗ Thị Thanh Bình
+- Mã học viên: 2A202603709
+- Bài đã chọn: A
+- Công cụ và model dùng cho Chat App v1 và v2: Gemini, cùng một model cho v1 và v2 (v1 chạy trong chat đã dùng cho vibe check, v2 chạy trong chat mới)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 17/24 ca đạt (70,8%), điểm reply trung bình 1,50, 3 lỗi nghiêm trọng (T03, T10, T17: nêu giờ không có trong lịch của tuyến).
+- Kết quả v2: 16/24 ca đạt (66,7%), điểm reply trung bình 1,50, 0 lỗi nghiêm trọng; sửa được T03, T17, T18, T20 nhưng thụt lùi ở T12, T14, T21, T23, T24 vì `seat_type` bị đưa vào `missing`.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Revert**. Luật commit trước v1: chưa qua ngưỡng (16 < 21) và P2 − P1 = −1 < 3 nên Revert, dù v2 hết lỗi nghiêm trọng. Mỗi bản chỉ chạy một lần nên chưa biết lỗi `missing` do prompt hay do ngẫu nhiên; v3 dự kiến thêm quy tắc `missing` rõ ràng.
